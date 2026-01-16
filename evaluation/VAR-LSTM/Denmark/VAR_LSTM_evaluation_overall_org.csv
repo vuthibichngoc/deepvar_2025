@@ -1,0 +1,6 @@
+Metric,Value
+Test Time (seconds),1.50
+Test MSE,2442.1697
+Test MAE,29.8085
+Test RMSE,49.4183
+Test CV RMSE,0.3313

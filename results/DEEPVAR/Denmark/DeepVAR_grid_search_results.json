@@ -1,0 +1,16 @@
+{
+    "best_params": {
+        "learning_rate": 0.0003,
+        "batch_size": 128,
+        "units_lstm": 128,
+        "epoch": 300,
+        "dropout": 0.0,
+        "L2_reg": 1e-05,
+        "final_lr": 1.8750000890577212e-05,
+        "epoch_trained": 267
+    },
+    "look_back": 8,
+    "best_lag_VAR": 8,
+    "best_MSE": 0.07017547076812325,
+    "search_time_seconds": 4258.702571392059
+}
